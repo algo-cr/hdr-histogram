@@ -1,0 +1,17 @@
+name: hdr-histogram
+version: 1.0.0
+authors:
+  - Stephen Belanger
+
+description: |
+  Zero-dependency, pure-Crystal High Dynamic Range (HDR) Histogram with both
+  single-threaded (HDRHistogram::Histogram) and lock-free atomic
+  (HDRHistogram::ConcurrentHistogram) implementations for high-precision latency
+  and value distribution tracking.
+
+homepage: https://github.com/algo-cr/hdr-histogram
+repository: https://github.com/algo-cr/hdr-histogram
+documentation: https://algo-cr.github.io/hdr-histogram
+
+crystal: '>= 1.22.0'
+license: MIT
